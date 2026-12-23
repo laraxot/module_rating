@@ -1,18 +1,18 @@
 {
-    "name": "laraxot/module_rating_fila3",
-    "description": "",
-    "authors": [{
-        "name": "Marco Sottana",
-        "email": "marco.sottana@gmail.com"
-    }],
+    "name": "laraxot/module_rating",
+    "description": "Modulo Rating Laraxot legacy: valutazioni per applicazioni Laravel con Livewire. Successore: module_rating_fila5.",
+    "authors": [
+        {
+            "name": "Marco Sottana",
+            "email": "marco.sottana@gmail.com"
+        }
+    ],
     "extra": {
         "laravel": {
             "providers": [
                 "Modules\\Rating\\Providers\\RatingServiceProvider"
             ],
-            "aliases": {
-
-            }
+            "aliases": {}
         }
     },
     "autoload": {
@@ -72,5 +72,16 @@
         }
     },
     "minimum-stability": "dev",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "homepage": "https://github.com/laraxot/module_rating",
+    "keywords": [
+        "ratings",
+        "reviews",
+        "livewire",
+        "laravel",
+        "laravel-module",
+        "laraxot",
+        "php",
+        "legacy"
+    ]
 }
